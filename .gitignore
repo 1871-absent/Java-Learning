@@ -1,0 +1,30 @@
+# Java compiled files
+*.class
+*.jar
+*.war
+
+# Build directories
+target/
+build/
+out/
+
+# Gradle
+.gradle/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+.history/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
