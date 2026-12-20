@@ -17,6 +17,7 @@ out/
 # IDE
 .idea/
 .history/
+.vscode/
 
 # Logs
 *.log
